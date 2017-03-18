@@ -7,6 +7,6 @@
 *  [Trees]()
 *  [Recursion](http://programminginterviewprep.com/InterviewQuestions/recursion/recursion.html)
 *  [Binary Search](http://programminginterviewprep.com/InterviewQuestions/sortingandsearching/binarysearch.html)
-*  [Dynamic Programming](http://programminginterviewprep.com/InterviewQuestions/sortingandsearching/dp.html)
+*  [Dynamic Programming](http://programminginterviewprep.com/InterviewQuestions/dp.html)
 *  [Object Oriented Design]()
 *  [System Design]()
