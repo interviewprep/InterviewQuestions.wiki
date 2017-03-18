@@ -6,7 +6,7 @@
 *  [Linked List](http://programminginterviewprep.com/InterviewQuestions/linkedlist/linkedlist.html)
 *  [Trees]()
 *  [Recursion](http://programminginterviewprep.com/InterviewQuestions/recursion/recursion.html)
-*  [Binary Search]((http://programminginterviewprep.com/InterviewQuestions/sortingandsearching/binarysearch.html)
+*  [Binary Search](http://programminginterviewprep.com/InterviewQuestions/sortingandsearching/binarysearch.html)
 *  [Dynamic Programming]()
 *  [Object Oriented Design]()
 *  [System Design]()
