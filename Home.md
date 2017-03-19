@@ -9,5 +9,5 @@
 *  [Binary Search](http://programminginterviewprep.com/InterviewQuestions/sortingandsearching/binarysearch.html)
 *  [Dynamic Programming](http://programminginterviewprep.com/InterviewQuestions/dp.html)
 *  [Graphs](http://programminginterviewprep.com/InterviewQuestions/graphs.html)
-*  [Object Oriented Design]()
+*  [Object Oriented Design](http://programminginterviewprep.com/InterviewQuestions/oops.html)
 *  [System Design]()
