@@ -2,7 +2,7 @@
 
 
 *  [Time complexity](https://medium.com/@interviewstudygroup/time-complexity-665ec5bbacef)
-*  [Arrays](http://programminginterviewprep.com/InterviewQuestions/arrays/arrays.html)
+*  [Arrays](https://medium.com/@interviewstudygroup/arrays-4e1e1f124b8f)
 *  [Linked List](http://programminginterviewprep.com/InterviewQuestions/linkedlist/linkedlist.html)
 *  [Trees](http://programminginterviewprep.com/InterviewQuestions/trees/Trees.html)
 *  [Recursion](http://programminginterviewprep.com/InterviewQuestions/recursion/recursion.html)
