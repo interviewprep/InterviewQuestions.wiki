@@ -1,7 +1,7 @@
 # Programming Interview Prep
 
 
-*  [Time complexity](http://programminginterviewprep.com/timecomplexity.html)
+*  [Time complexity](https://medium.com/@interviewstudygroup/time-complexity-665ec5bbacef)
 *  [Arrays](http://programminginterviewprep.com/InterviewQuestions/arrays/arrays.html)
 *  [Linked List](http://programminginterviewprep.com/InterviewQuestions/linkedlist/linkedlist.html)
 *  [Trees](http://programminginterviewprep.com/InterviewQuestions/trees/Trees.html)
