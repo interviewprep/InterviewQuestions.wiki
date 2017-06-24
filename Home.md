@@ -5,7 +5,7 @@
 *  [Arrays](https://medium.com/@interviewstudygroup/arrays-4e1e1f124b8f)
 *  [Linked List](http://programminginterviewprep.com/InterviewQuestions/linkedlist/linkedlist.html)
 *  [Trees](https://medium.com/@interviewstudygroup/binary-trees-29619cf86cfb)
-*  [Recursion](http://programminginterviewprep.com/InterviewQuestions/recursion/recursion.html)
+*  [Recursion](https://medium.com/@interviewstudygroup/recursion-fbf61e48b6e8)
 *  [Binary Search](http://programminginterviewprep.com/InterviewQuestions/sortingandsearching/binarysearch.html)
 *  [Sorting](http://programminginterviewprep.com/InterviewQuestions/search.html)
 *  [Dynamic Programming](http://programminginterviewprep.com/InterviewQuestions/dp.html)
