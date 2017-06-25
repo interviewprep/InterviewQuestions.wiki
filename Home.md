@@ -7,7 +7,7 @@
 *  [Trees](https://medium.com/@interviewstudygroup/binary-trees-29619cf86cfb)
 *  [Recursion](https://medium.com/@interviewstudygroup/recursion-fbf61e48b6e8)
 *  [Binary Search](http://programminginterviewprep.com/InterviewQuestions/sortingandsearching/binarysearch.html)
-*  [Sorting](http://programminginterviewprep.com/InterviewQuestions/search.html)
+*  [Sorting](https://medium.com/@interviewstudygroup/sorting-ef71dfe7c19c)
 *  [Dynamic Programming](http://programminginterviewprep.com/InterviewQuestions/dp.html)
 *  [Graphs](http://programminginterviewprep.com/InterviewQuestions/graphs.html)
 *  [Object Oriented Design](http://programminginterviewprep.com/InterviewQuestions/oops.html)
